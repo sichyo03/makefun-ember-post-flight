@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBER POST — Last Mail Plane of the Dusk Archipelago</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin:0; padding:0; background:#160f22; height:100%; overflow:hidden;
+    font-family:"Trebuchet MS","Segoe UI",Verdana,sans-serif; }
+  #wrap { position:fixed; inset:0; display:flex; align-items:center; justify-content:center;
+    background:radial-gradient(ellipse at 50% 40%, #2b1a3e 0%, #160f22 75%); }
+  canvas { width:min(100vw,160vh); height:auto; aspect-ratio:8/5; display:block;
+    box-shadow:0 18px 70px rgba(0,0,0,.65); border-radius:6px; cursor:crosshair; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="sky" width="1280" height="800"
+  aria-label="Ember Post flight game canvas"></canvas></div>
+<script src="src/flight-model.js"></script>
+<script src="src/missions-sorties.js"></script>
+<script src="src/fuel-hull-decisions.js"></script>
+<script src="src/landing-grader.js"></script>
+<script src="src/terrain-islands.js"></script>
+<script src="src/aircraft-render.js"></script>
+<script src="src/hud-instruments.js"></script>
+<script src="src/audio-synth.js"></script>
+<script src="src/input-controls.js"></script>
+<script src="src/main-game.js"></script>
+</body>
+</html>
